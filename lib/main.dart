@@ -16,6 +16,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         //? This is the theme of application.
         colorScheme: .fromSeed(seedColor: Colors.brown.shade900),
+        brightness: Brightness.dark,
       ),
       home: const HomePage(),
     );
